@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "credential_id": "807ad09c-5fd7-5d41-b6bc-8fd200c24327",
+      "created_at": "2026-02-28T16:04:56.994661\u002B07:00",
+      "group_id": "d5017bcf-18ed-4e70-9b90-124c6ecbde68",
+      "group_name": null,
+      "first_compromise_time": "2026-02-28T14:46:11\u002B07:00",
+      "url": "https://eticket.vnpt.vn/Login/Index",
+      "username": "hah123",
+      "password": "abcd",
+      "severity": "medium",
+      "status_id": "019ca37e-6aa2-73f0-9fb6-866e67e76140",
+      "status": "open"
+    },
+    {
+      "credential_id": "f0adecbe-944f-53bc-bcde-5ff8367c80cc",
+      "created_at": "2026-02-28T16:04:56.994648\u002B07:00",
+      "group_id": "d5017bcf-18ed-4e70-9b90-124c6ecbde68",
+      "group_name": null,
+      "first_compromise_time": "2026-02-28T14:46:11\u002B07:00",
+      "url": "https://eticket.vnpt.vn/Login/Index",
+      "username": "haha123",
+      "password": "Duan1905@",
+      "severity": "medium",
+      "status_id": "019ca37e-6aa2-73f0-9fb6-8654cc1e6120",
+      "status": "open"
+    }
+  ],
+  "total": 10,
+  "page": 1,
+  "size": 2,
+  "pages": 1
+}
